@@ -76,3 +76,19 @@ Add each day's new words here, in your own words.
 
 ## Week 4 Thursday (JS)
 - **counter**; variable that goes up by one each time something happens. It helps to count.
+
+## Week 5 Monday (HTML)
+- **toggle**; singular control that switches something between two states.
+- **hamburger icon**; 3 lines that mean menu.
+
+## Week 5 Tuesday (CSS)
+- **display**; decides how and if should shows.
+- **combined selector**; targets one element with mulitple selectors.
+
+## Week 5 Wednesday (JS)
+- **classlist**; list classes an element has right now that javascript can change it. 
+- **classlist,addr**; puts a class on an element.
+
+## Week 5 Thursday (JS)
+- **classList.toggles**; adds a class if its missing, and removes if it there is one button that can open and close.
+Week 5 day 1 menu button in header nav has an id. Week 5 day 2 menu hidden .open class shows it. Week 5 day 3 clicking menu opens the menu 

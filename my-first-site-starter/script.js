@@ -29,6 +29,10 @@ function showMessage() {
      console.log(clickCount);
      document.querySelector("#hero-message").textContent = `You've clicked about ${clickCount} times!`;
 }
+function toggleMenu(){
+    const mainNav = document.querySelector("#main-nav");
+    mainNav.classList.toggle("open");
+}
 function resetCount (){
     clickCount = 0;
     document.querySelector("#hero-message").textContent = "The count has reset KEEP CLICKING!!!";
@@ -37,6 +41,7 @@ const resetButton = document.querySelector("#reset-button");
 resetButton.addEventListener("click", resetCount);
 
 
-
 const heroButton = document.querySelector("#hero-button");
 heroButton.addEventListener("click", showMessage);
+
+menuButton.addEventListener("click", openMenu);
