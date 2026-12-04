@@ -91,4 +91,3 @@ Add each day's new words here, in your own words.
 
 ## Week 5 Thursday (JS)
 - **classList.toggles**; adds a class if its missing, and removes if it there is one button that can open and close.
-Week 5 day 1 menu button in header nav has an id. Week 5 day 2 menu hidden .open class shows it. Week 5 day 3 clicking menu opens the menu 

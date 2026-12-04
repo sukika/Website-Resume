@@ -71,9 +71,6 @@ button {
   background-color: #f4edff;
 }
 
-#main-nav {
-  display: none;
-}
 
 #main-nav.open{
   display: block;
