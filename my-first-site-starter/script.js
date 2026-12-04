@@ -44,4 +44,5 @@ resetButton.addEventListener("click", resetCount);
 const heroButton = document.querySelector("#hero-button");
 heroButton.addEventListener("click", showMessage);
 
+const menuButton = document.querySelector("#menu-button");
 menuButton.addEventListener("click", openMenu);
