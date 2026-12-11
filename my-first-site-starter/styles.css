@@ -86,9 +86,9 @@ button {
 
 #about {
  color: #5b4777;
- max-width: 100%;
+ max-width: 700px;
 }
 
 img {
-  width: 500px;
+  max-width: 100%; 
 }
