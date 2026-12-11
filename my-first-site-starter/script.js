@@ -45,4 +45,19 @@ const heroButton = document.querySelector("#hero-button");
 heroButton.addEventListener("click", showMessage);
 
 const menuButton = document.querySelector("#menu-button");
-menuButton.addEventListener("click", openMenu);
+menuButton.addEventListener("click", toggleMenu);
+
+function showFact(fact) {
+    const aboutFact = document.querySelector("#about-fact");
+    aboutFact.textContent = `Fun Fact: ${fact}`;
+}
+
+  document.querySelector("#fact-one").addEventListener("click", function() {
+        showFact("I really love garlic bread!");
+    });
+    document.querySelector("#fact-two").addEventListener("click", function() {
+        showFact("When you see the sunset, the sun has already dipped below the horizon");
+    });
+
+
+console.log(document.querySelector("#about-fact"));

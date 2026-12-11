@@ -91,3 +91,24 @@ Add each day's new words here, in your own words.
 
 ## Week 5 Thursday (JS)
 - **classList.toggles**; adds a class if its missing, and removes if it there is one button that can open and close.
+
+
+## Week 6 Monday (HTML)
+- **img**; element that puts an image on a page. 
+- **src**; attribute that says which file to show.
+- **alt**; words that describe the image. 
+
+## Week 6 Tuesday (CSS)
+- **max-width**; widest an element can go.
+- **container**; element that has something sit inside of it.
+
+## Week 6 Wednesday (JS)
+- **paramteret**; the place holder a blank in a function.
+- **arugment**; the actual value you pur in th eblank when you call the function.
+- **undefined**: what a blank holds when you dont give it value.
+
+
+## Week 5 Thursday (JS)
+- **Today I did**; created two new button functions that when you click them shows you facts.
+
+

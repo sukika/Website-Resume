@@ -72,6 +72,14 @@ button {
 }
 
 
-#main-nav.open{
+#main-nav.open {
   display: block;
+}
+
+#about {
+ color: #5b4777;
+}
+
+img {
+  width: 500px;
 }
