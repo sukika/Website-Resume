@@ -39,6 +39,14 @@
 
 }
 
+#main-nav .nav-links{
+  display: none;
+}
+
+#main-nav.open .nav-links{
+  display: flex; 
+}
+
 .hero {
   background-color: #f6f3ff;
   font-size: 14px;
@@ -78,6 +86,7 @@ button {
 
 #about {
  color: #5b4777;
+ max-width: 100%;
 }
 
 img {

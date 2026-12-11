@@ -108,7 +108,7 @@ Add each day's new words here, in your own words.
 - **undefined**: what a blank holds when you dont give it value.
 
 
-## Week 5 Thursday (JS)
+## Week 6 Thursday (JS)
 - **Today I did**; created two new button functions that when you click them shows you facts.
 
 
